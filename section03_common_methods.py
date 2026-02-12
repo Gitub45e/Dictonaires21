@@ -39,9 +39,6 @@ def run():
     print(f"Player now: {player}")
 
     # TODO 1: Create a dictionary called "shop" with:
-    #         "health potion" → 25, "mana potion" → 30,
-    #         "antidote" → 15, "revive crystal" → 100
-    #         Print all the item names using .keys()
     shop = {
         "name": "Shop",
         "health potion": 25,
@@ -51,17 +48,12 @@ def run():
     }
 print(list(shop.keys()))
  # TODO 2: Use the "in" operator to check if "elixir" is in the shop
- #         Then check if "antidote" is in the shop
- #         Print both results with descriptive messages
 if shop["elixir"] in shop:
     print("elixir is in shop")
 else:
     print("elixir is not in shop")
 
     # TODO 3: Use .pop() to remove "revive crystal" from the shop
-    #         Store the price in a variable and print:
-    #         "Bought revive crystal for {price} gold!"
-    #         Then print the remaining shop items using .items()
     shop.pop("revive_crystal")
     print("Bought revive crystal for {price} gold!")
 
